@@ -1,5 +1,41 @@
-# 💫 Hi 👋, I'm Md. Nafim Muttaki
-## Student at Rajshahi College, Rajshahi | Likes Chess | Programming & Technology Enthusiast
+# Md. Nafim Muttaki
+**Student · Developer · Chess Player (1700) · Graphic Designer**
+
+HSC 2028 (Science) at **Rajshahi College** | SSC 2026 Alumnus of **Govt. Laboratory High School, Rajshahi**  
+Based in Rajshahi, Bangladesh · Goes by **Nafim** / **Naphium**
+
+---
+
+### About Me
+I build lightweight, zero-cost, serverless web apps and tools—mostly stripping away bloat to make things run fast on modest hardware. Outside of coding, I'm usually solving advanced STEM problems, analyzing chess endgames, tinkering with ESP8266 microcontrollers, or designing minimalist vector graphics.
+
+- 🏆 **Recognition:** Regional Programming Contest Finalist
+- ♟️ **Chess:** ~1700 rating | [Lichess](https://lichess.org/@/MdNafimMuttaki)
+
+---
+
+### Featured Projects
+
+| Project | Description | Link |
+| :--- | :--- | :--- |
+| **Portfolio & Tools Hub** | Personal hub with a Casio fx-991EX web calculator, image compressor, QR generator, PDF tools, and a few hidden Easter eggs. | [nafim.vercel.app](https://nafim.vercel.app) |
+| **NafChessLog** | Chess game review & analysis tool supporting Chess.com, Lichess, PGN, and FEN imports with accuracy & Elo estimation. | [nafchesslog.vercel.app](https://nafchesslog.vercel.app) |
+| **HSC 2028 Revision Roadmap** | Chapter-by-chapter syllabus progress tracker built for Bangladeshi HSC 2028 Science students. | [hsc28route.vercel.app](https://hsc28route.vercel.app) |
+| **Naphium Chess** | No-login multiplayer online chess platform. | — |
+| **Multipurpose Discord Bot** | Prefix-based (`.`) bot with 500+ commands, categorized interactive help menus, and a private owner dashboard. | — |
+
+---
+
+### Tech & Tools
+- **Languages:** TypeScript, JavaScript, Python, C, C++, Arduino (ESP8266 / NodeMCU)
+- **Web & Infra:** React, CSS, Vercel, Cloudflare Pages, Supabase, Turso
+- **Design & Media:** Adobe Illustrator, Adobe Photoshop, CapCut
+- **Environments:** Windows 10/11 & Kali Linux
+
+---
+
+### Connect
+[Portfolio](https://nafim.vercel.app) · [LinkedIn](https://linkedin.com/in/mdnafimmuttaki) · [Instagram](https://instagram.com/nafim.exe) · [Threads](https://threads.net/@nafim.exe) · [Facebook](
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/users/942790249099190343) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/naphium) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nafim.exe) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mdnafimmuttaki) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/mdnafimmuttaki) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/mdnafimmuttaki) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/Nafim10) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:muttakinafim35@gmail.com) 
 
